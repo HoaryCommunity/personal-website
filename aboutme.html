@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Daffa</title>
+    <link rel="stylesheet" href="style.aboutme.css">
+    <script src="script.aboutme.js" crossorigin="anonymous"></script>
+</head>
+
+<!-- Breadcrumb -->
+<nav class="breadcrumb">
+  <a href="index.html">Beranda</a>
+  <span>›</span>
+  <span class="current">About Me</span>
+</nav>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <h1 class="logo">Daffa<span>Jaya</span></h1>
+            <ul class="nav-links">
+                <li><a href="#about">Tentang diriku</a></li>
+                <li><a href="#hobbies">Hobbi</a></li>
+                <li><a href="#certificates">sertifikat</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skill</a></li>
+                <li><button id="theme-toggle"><i class="fas fa-moon"></i></button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="about" class="hero">
+        <div class="hero-content">
+            <img src="fto sklh.jpg" alt="Profile" class="profile-img">
+            <h2>Dap</h2>
+            <h3><span class="typing"></span></h3>
+            <p>Aku Gapapa</p>
+        </div>
+    </section>
+
+    <!-- Hobbies -->
+    <section id="hobbies">
+        <h2 class="section-title">Hobi</h2>
+        <div class="card-container">
+            <div class="card tilt"><i class="fas fa-gamepad"></i><h3>Games</h3></div>
+            <div class="card tilt"><i class="fas fa-music"></i><h3>Music</h3></div>
+            <div class="card tilt"><i class="fas fa-code"></i><h3>Bulu Tangkis</h3></div>
+        </div>
+    </section>
+
+    <!-- Certificates -->
+<section id="certificates">
+    <h2 class="section-title">Sertifikat</h2>
+    <div class="card-container">
+        <div class="card tilt">
+            <img src="img/sertifikat1.jpg" alt="Rangking 1" class="cert-img" onclick="openPopup(this.src)">
+            <h3>Rangking 1</h3>
+        </div>
+        <div class="card tilt">
+            <img src="img/sertifikat2.jpg" alt="Cisco" class="cert-img" onclick="openPopup(this.src)">
+            <h3>Cisco</h3>
+        </div>
+        <div class="card tilt">
+            <img src="img/sertifikat3.jpg" alt="Mikrotik Fest" class="cert-img" onclick="openPopup(this.src)">
+            <h3>Mikrotik Fest</h3>
+        </div>
+    </div>
+</section>
+
+<!-- Popup untuk preview -->
+<div id="popup" class="popup">
+    <span class="close" onclick="closePopup()">&times;</span>
+    <img id="popup-img" src="" alt="Sertifikat Besar">
+</div>
+
+
+    <!-- Projects -->
+    <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="filter-buttons">
+        <button data-filter="all">all</button>
+        <button data-filter="web">Book</button>
+        <button data-filter="design">Desain</button>
+    </div>
+    <div class="project-grid">
+        <div class="project-card" data-category="web">
+            <img src="E-book.png" alt="Project Web" onclick="openGallery(['E-book.png','img/project1b.jpg'])">
+            <h3>E-book</h3>
+        </div>
+        <div class="project-card" data-category="design">
+            <img src="Belajar Mendesain.png" alt="Banner" onclick="openGallery(['belajar mendesain.png','majono.png','haikyu.png'])">
+            <h3>Banner</h3>
+        </div>
+        <div class="project-card" data-category="design">
+            <img src="Belajar membuat poster.png" alt="Poster" onclick="openGallery(['belajar membuat poster.png','poster kisah sahabat.png','poster kisah apalah.png'])">
+            <h3>Poster</h3>
+        </div>
+    </div>
+</section>
+
+<!-- Popup Gallery -->
+<div id="gallery-popup" class="popup">
+    <span class="close" onclick="closeGallery()">&times;</span>
+    <img id="gallery-img" src="">
+    <div class="gallery-controls">
+        <button onclick="prevImage()">&#10094;</button>
+        <button onclick="nextImage()">&#10095;</button>
+    </div>
+</div>
+
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2 class="section-title">Skill</h2>
+        <div class="skills-container">
+            <div class="skill">
+                <svg><circle cx="50" cy="50" r="45"></circle><circle cx="50" cy="50" r="45" style="--percent:80"></circle></svg>
+                <span>HTML</span>
+            </div>
+            <div class="skill">
+                <svg><circle cx="50" cy="50" r="45"></circle><circle cx="50" cy="50" r="45" style="--percent:50"></circle></svg>
+                <span>CSS</span>
+            </div>
+            <div class="skill">
+                <svg><circle cx="50" cy="50" r="45"></circle><circle cx="50" cy="50" r="45" style="--percent:10"></circle></svg>
+                <span>JavaScript</span>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.aboutme.js"></script>
+</body>
+</html>
